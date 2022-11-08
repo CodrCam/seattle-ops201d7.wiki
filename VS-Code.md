@@ -38,7 +38,7 @@ VS Code [extensions](https://code.visualstudio.com/docs/editor/extension-marketp
 * [Emacs](https://marketplace.visualstudio.com/items?itemName=hiro-sun.vscode-emacs)
 
 ### [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-reference)
-> We also have a printable version of these keyboard shortcuts. Help > Keyboard Shortcut Reference displays a condensed PDF version suitable for printing as an easy reference.
+> Help > Keyboard Shortcut Reference displays a condensed PDF version suitable for printing as an easy reference.
 
 ### Below are links to the three platform-specific versions (US English keyboard):
 * [Windows](https://go.microsoft.com/fwlink/?linkid=832145)
