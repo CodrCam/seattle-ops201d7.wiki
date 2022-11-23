@@ -11,6 +11,6 @@
   * HDD storage instances for high-density storage needs
   * Networking improved performance for lower latencies and network issues
 
-## Setting up an ec2 instance is easy as copying your local libraries and working from there. Or spinning up multiple instances varied on different tasks or apps. 
+### Setting up an ec2 instance is easy as copying your local libraries and working from there. Or spinning up multiple instances varied on different tasks or apps. 
   * That's what makes ec2 awesome is it's scalability on size and costs. 
   * However PROTECT your ec2 creds, because it they're hacked you could be in big debt fast if malicious actors use it for crypto mining or something else of the sort. 
